@@ -1,9 +1,13 @@
 ## 👋 Hi, I'm Khadija Mohammad
-### 🤖 AI Engineer | Machine Learning | Generative AI | Python
+### 🤖 AI Engineer | Generative AI | LLM Applications | AI Agents | Python
 
-I’m a Computer Engineering Master’s graduate specializing in Artificial Intelligence. I enjoy building practical AI applications that combine Machine Learning, NLP, LLMs, and backend technologies to solve real-world problems.
+I’m a Computer Engineering Master's graduate specializing in Artificial Intelligence, passionate about designing and developing practical AI-powered solutions that solve real-world problems.
 
-My experience includes developing AI-powered systems using Python, FastAPI, LLMs, PostgreSQL, and Flutter, as well as conducting research in Deep Learning and Natural Language Processing.
+My work focuses on Machine Learning, Deep Learning, Natural Language Processing (NLP), Generative AI, and Large Language Models (LLMs).
+
+I enjoy building end-to-end AI applications, developing intelligent agents, integrating LLMs with external tools and APIs, and implementing Retrieval-Augmented Generation (RAG) systems to make AI applications more useful and reliable.
+
+My technical experience includes Python, FastAPI, REST APIs, PostgreSQL, Flutter, and AI technologies. I am particularly interested in AI Agents, intelligent automation, and building AI-powered business solutions.
 _____________________________________________________________________________________________________________________________________________________
 ## 🧠 Technical Skills
 
@@ -11,26 +15,62 @@ AI & Machine Learning
 
 - Machine Learning & Deep Learning
 - Natural Language Processing (NLP)
+- Neural Networks
+- Computer Vision
+- Generative AI
 - Large Language Models (LLMs)
 - Llama, BERT, ELMo
 - Prompt Engineering
 
-Development
+Generative AI & AI Engineering
+
+- AI Agents & Tool Calling
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Semantic Search
+- Vector Databases (ChromaDB)
+- Document Processing & Retrieval
+- LLM Integration
+
+Programming & Backend Development
 
 - Python
 - FastAPI
-- Flutter / Dart
 - REST APIs
+- Flutter / Dart
 
 Database & Tools
 
 - PostgreSQL
+- ChromaDB
 - SQLAdmin
 - Git & GitHub
+- MongoDB
 
 _____________________________________________________________________________________________________________________________________________________
 
 # 🚀 Featured Projects
+##🧠 RAG Pipeline – Document Retrieval System
+
+A Retrieval-Augmented Generation (RAG) project developed using Python to build a document processing and semantic retrieval pipeline.
+
+The system processes PDF and TXT documents, splits their content into smaller chunks while preserving metadata, generates semantic embeddings using Sentence Transformers, and stores the resulting vectors in ChromaDB.
+
+It supports semantic similarity search to retrieve the most relevant document chunks based on user queries, including their source information and similarity distances.
+
+Key Features:
+
+- PDF and TXT document loading.
+- Text chunking with metadata preservation.
+- Semantic embeddings using Sentence Transformers.
+- Persistent vector storage using ChromaDB.
+- Semantic similarity search and document retrieval.
+- Retrieval results with source information and distance scores.
+
+Technologies: Python · RAG · Sentence Transformers · Embeddings · ChromaDB · Vector Databases
+_____________________________________________________________________________________________________________________________________________________
+
+🔗 Repository: Add repository link after publishing.
+
 ## 🫁 Riva — AI-Powered Healthcare System
 Developed an AI-powered healthcare application called “Riva” for respiratory and lung disease prediction using FastAPI, Flutter, and Large Language Models (LLMs). The system allows users to enter detailed symptoms and personal health information such as age and smoking status, then predicts potential respiratory diseases using Llama-based AI models and prompt engineering techniques. Flutter was used to develop the frontend mobile application, while FastAPI was used for the backend services. Built an admin dashboard using SQLAdmin for managing users and monitoring AI-generated diagnoses. PostgreSQL was used for storing user data and diagnostic results.
 Technologies: Python · FastAPI · Flutter · PostgreSQL · Llama · Machine Learning · Audio Processing · Prompt Engineering · SQLAdmin
